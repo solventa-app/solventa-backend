@@ -1,11 +1,11 @@
 fastapi==0.165.0
-uvicorn[standard]==0.54.0
-httpx==0.28.1
+uvicorn[standard]==0.55.0
+httpx==0.29.0
 pydantic==2.14.4
 prometheus-fastapi-instrumentator==8.1.0
 purgatory==3.0.2
 redis==5.2.1
-rq==3.0.0
+rq==3.0.1
 opentelemetry-sdk==1.45.2
 opentelemetry-exporter-otlp-proto-http==1.45.2
 google-auth==2.63.1
