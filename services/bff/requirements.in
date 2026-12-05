@@ -1,8 +1,8 @@
 fastapi==0.165.0
-uvicorn[standard]==0.54.0
-httpx==0.28.1
+uvicorn[standard]==0.55.0
+httpx==0.29.0
 prometheus-fastapi-instrumentator==8.1.0
-strawberry-graphql[fastapi]==0.341.3
+strawberry-graphql[fastapi]==0.343.3
 pyjwt==2.15.1
 # ES256 de los tokens de socios (HU-W07); pyjwt la necesita para las claves EC.
 cryptography==50.0.2
