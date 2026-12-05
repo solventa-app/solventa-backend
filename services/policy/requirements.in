@@ -1,6 +1,6 @@
 fastapi==0.165.0
-uvicorn[standard]==0.54.0
-httpx==0.28.1
+uvicorn[standard]==0.55.0
+httpx==0.29.0
 prometheus-fastapi-instrumentator==8.1.0
 alembic==1.20.1
 sqlalchemy==2.1.9
